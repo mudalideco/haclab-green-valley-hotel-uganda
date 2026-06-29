@@ -1,19 +1,19 @@
 @import "tailwindcss";
 
 :root {
-  --primary: #0D7C5C;
-  --primary-hover: #0A6348;
+  --primary: #2E8B57;
+  --primary-hover: #277548;
   --primary-light: #E8F5F0;
   --primary-dark: #08503A;
-  --background: #FEFAF3;
-  --foreground: #1A1A1A;
-  --muted: #F5F0E8;
-  --muted-foreground: #7A7A7A;
-  --accent: #C9993C;
-  --accent-hover: #B8892E;
-  --accent-light: #FDF6E8;
+  --background: #FFFFFF;
+  --foreground: #212529;
+  --muted: #F8F9FA;
+  --muted-foreground: #6C757D;
+  --accent: #FF8C00;
+  --accent-hover: #E07A00;
+  --accent-light: #FFFAF0;
   --surface: #FFFFFF;
-  --border: #E8E0D8;
+  --border: #DEE2E6;
   --radius: 0.5rem;
   --font-heading: 'Playfair Display', Georgia, serif;
   --font-body: 'DM Sans', system-ui, sans-serif;
